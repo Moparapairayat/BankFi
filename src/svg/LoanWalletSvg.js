@@ -1,5 +1,5 @@
 import * as React from 'react';
-import Svg, {SvgProps, Path} from 'react-native-svg';
+import Svg, {Path} from 'react-native-svg';
 
 const LoanWalletSvg = () => (
   <Svg width={22} height={22} fill="none">

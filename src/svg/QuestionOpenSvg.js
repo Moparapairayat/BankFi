@@ -1,5 +1,5 @@
 import * as React from 'react';
-import Svg, {SvgProps, Path} from 'react-native-svg';
+import Svg, {Path} from 'react-native-svg';
 
 const QuestionOpenSvg = () => (
   <Svg width={11} height={7} fill="none">
