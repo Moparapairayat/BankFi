@@ -69,7 +69,7 @@ const CardDetails = ({navigation}) => {
                     color: theme.COLORS.white,
                   }}
                 >
-                  teofin platinum
+                  BankFi platinum
                 </Text>
               </View>
               <View
